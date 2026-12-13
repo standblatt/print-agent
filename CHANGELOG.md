@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-13
+
 ### Security
 - Built with Go 1.27.5, which fixes GO-2026-6859 in `net/http` and GO-2026-6809 in `crypto/x509` (by @HB9HIL)
 
