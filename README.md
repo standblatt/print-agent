@@ -27,7 +27,7 @@ checksums of all files.
    [latest release](https://github.com/standblatt/print-agent/releases/latest) and install it as a systemd service:
 
     ```sh
-    install standblatt-print-agent-linux-arm64 /usr/local/bin/standblatt-print-agent
+    install standblatt-print-agent-linux-amd64 /usr/local/bin/standblatt-print-agent
     printf 'STANDBLATT_URL=https://app.standblatt.ch\nSTANDBLATT_AGENT_TOKEN=<token>\n' > /etc/standblatt-print-agent.env
     chmod 600 /etc/standblatt-print-agent.env
     cat > /etc/systemd/system/standblatt-print-agent.service <<'EOF'
@@ -53,6 +53,16 @@ checksums of all files.
    document.
 
 `journalctl -u standblatt-print-agent` shows the log.
+
+### Update the Linux Setup
+
+Change the architecture if needed.
+
+```sh
+sudo wget -O /usr/local/bin/standblatt-print-agent https://github.com/standblatt/print-agent/releases/download/latest/standblatt-print-agent-linux-amd64
+sudo chmod +x /usr/local/bin/standblatt-print-agent
+sudo systemctl restart standblatt-print-agent.service
+```
 
 ## Configuration
 
