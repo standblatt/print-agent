@@ -36,6 +36,11 @@ updates:
       # svelte-check supports TypeScript up to 6.
       - dependency-name: typescript
         versions: [">= 7"]
+      # From these versions the vite peer dependency is "npm:@voidzero-dev/vite-plus-core@1.6.0": npm install fails.
+      - dependency-name: lingui-for-svelte
+        versions: [">= 0.7.2"]
+      - dependency-name: unplugin-lingui-macro
+        versions: [">= 0.5.0"]
 
   # The server tag of the contract test: a pull request after each server release runs the contract test against it.
   - package-ecosystem: docker
