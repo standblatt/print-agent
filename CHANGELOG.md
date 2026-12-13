@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+- Built with Go 1.27.5, which fixes GO-2026-6859 in `net/http` and GO-2026-6809 in `crypto/x509` (by @HB9HIL)
+
 ### Changed
 - The contract test runs against Standblatt 0.22.2; Dependabot raises the server version after each server release, so the contract test of its pull request checks the protocol against the new server (by @HB9HIL)
 

@@ -1,6 +1,6 @@
 module github.com/standblatt/print-agent/app
 
-go 1.27.2
+go 1.27.5
 
 replace github.com/standblatt/print-agent => ../
 
