@@ -59,6 +59,7 @@ checksums of all files.
 Change the architecture if needed.
 
 ```sh
+sudo systemctl stop standblatt-print-agent.service
 sudo wget -O /usr/local/bin/standblatt-print-agent https://github.com/standblatt/print-agent/releases/latest/download/standblatt-print-agent-linux-amd64
 sudo chmod +x /usr/local/bin/standblatt-print-agent
 sudo systemctl restart standblatt-print-agent.service
