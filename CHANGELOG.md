@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- PDFium bindings (`go-pdfium`) 1.22.0 (by @HB9HIL)
+
 ## [0.2.2] - 2026-12-13
 
 ### Security
