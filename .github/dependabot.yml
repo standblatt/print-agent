@@ -33,7 +33,7 @@ updates:
         update-types: [minor, patch]
     ignore:
       - dependency-name: "@wailsio/runtime"
-      # svelte-check supports TypeScript up to 6.
+      # Same TypeScript as the server, whose openapi-typescript does not run on 7.
       - dependency-name: typescript
         versions: [">= 7"]
 
