@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-31
+
 ### Changed
 - The contract test runs against the latest Standblatt release, on every push and once a week, instead of a fixed version raised by Dependabot (by @HB9HIL)
 - PDFium bindings (`go-pdfium`) 1.22.0 (by @HB9HIL)
