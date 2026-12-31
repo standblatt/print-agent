@@ -18,7 +18,7 @@
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@tailwindcss/vite": "^4.3.5",
 		"@tsconfig/svelte": "^5.0.9",
-		"@wailsio/runtime": "3.0.0-beta.32",
+		"@wailsio/runtime": "3.2.0",
 		"bits-ui": "^2.24.5",
 		"cn": "^0.5.2",
 		"lingui-for-svelte": "^0.7.3",
