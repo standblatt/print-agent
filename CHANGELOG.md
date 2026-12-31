@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- The contract test runs against the latest Standblatt release, on every push and once a week, instead of a fixed version raised by Dependabot (by @HB9HIL)
 - PDFium bindings (`go-pdfium`) 1.22.0 (by @HB9HIL)
 - Desktop app on Wails 3.2.0, the first stable line instead of the beta (by @HB9HIL)
 - Frontend packages updated; the Lingui plugins take the vite of the app through `overrides`, so Dependabot raises them again (by @HB9HIL)

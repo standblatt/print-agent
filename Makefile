@@ -1,6 +1,6 @@
 VERSION := $(shell git describe --tags --always --dirty 2>/dev/null)
-# The server image of the contract test, from its tag in testdata/contract/Dockerfile (raised by Dependabot).
-SERVER_VERSION := $(shell sed -n 's/^FROM .*://p' testdata/contract/Dockerfile)
+# The server of the contract test: the latest release, or make test SERVER_VERSION=vX.Y.Z.
+SERVER_VERSION = $(shell curl -sSfLo /dev/null -w '%{url_effective}' https://github.com/standblatt/server/releases/latest | sed 's|.*/||')
 CONTRACT := standblatt-contract
 
 GOOS := $(shell go env GOOS)
